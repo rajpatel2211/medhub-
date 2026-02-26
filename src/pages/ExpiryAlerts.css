@@ -1,0 +1,108 @@
+/* ✅ Make Whole Screen Scrollable */
+body, html {
+  height: 100%;
+ 
+  box-sizing: border-box; /* Prevent unwanted padding issues */
+  overflow-x: hidden;
+  background-color: #f4f4f9;
+  background-image: url('/src/assets/bg11.jpg'); /* Adjust path */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: playfair display;
+}
+
+/* ✅ Main Container */
+.expiry-alerts-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+}
+
+/* ✅ Back Button (Fix Left Alignment) */
+.back-button {
+  position: fixed;  /* Keeps it visible even when scrolling */
+  top: 62px;
+  left: 20px;
+  padding: 10px 16px;
+  font-size: 18px;
+  background: #a00030;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  border: 1px solid #4c64b7; /* Added border */
+  cursor: pointer;
+  z-index: 1000; /* Ensures it's on top */
+  transition: background 0.3s, transform 0.2s;
+}
+
+.back-button:hover {
+  background: #4C64B7;
+ color: white;
+  transform: scale(1.05);
+}
+
+/* ✅ Back Icon */
+.back-icon {
+  font-size: 18px;
+}
+
+/* ✅ Title */
+.expiry-alerts-title {
+  font-size: 27px;
+  color: #4C64B7;
+  margin-top: 50px; /* Adjust to prevent overlap */
+  text-align: center;
+}
+
+/* ✅ Table */
+.expiry-alerts-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.expiry-alerts-table th, 
+.expiry-alerts-table td {
+  border: 1px solid #4c64b7; /* Added border */
+  padding: 10px;
+  text-align: left;
+}
+
+.expiry-alerts-table th {
+  background-color: #f8d7da;
+}
+
+.expired-date {
+  color: red;
+  font-weight: bold;
+}
+
+.no-expiry-alerts {
+  color: #28a745;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+  .back-btn {
+    font-size: 14px;
+    padding: 6px 10px;
+    left: 0; /* Ensure it stays on the left */
+  }
+
+  .expiry-alerts-title {
+    font-size: 20px;
+    margin-top: 50px;
+  }
+
+  .expiry-alerts-table th,
+  .expiry-alerts-table td {
+    font-size: 14px;
+    padding: 8px;
+  }
+}

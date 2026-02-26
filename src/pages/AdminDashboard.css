@@ -1,0 +1,103 @@
+.admin-dashboard {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  min-height: 100vh;
+
+}
+
+/* Header */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dashboard-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 50px;
+  margin-bottom: 20px;
+  color: #4C64B7;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  margin-left: 850px ;
+  font-family: playfair display;
+  
+}
+
+.logout-button {
+  padding: 8px 16px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+.logout-button:hover {
+  background: #c0392b;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px ;
+  border: 2px solid #000957;
+ 
+}
+
+.dashboard-title{
+  margin-top: 100px;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+ 
+}
+
+.user-table th,
+.user-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border: 2px solid #000957;
+}
+
+.user-table th {
+  background-color: #f8d7da;
+  color: black;
+  font-weight: bold;
+  
+}
+
+.user-table tbody tr:nth-child(even) {
+  background: #f2f2f2;
+  
+  
+}
+
+/* No Users */
+.no-users {
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+/* Delete Button */
+.delete-button {
+  padding: 6px 12px;
+  background-color: #4C64B7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.delete-button:hover {
+  background: #d8b4fe;
+  color: #4c64b7;
+}

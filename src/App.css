@@ -1,0 +1,101 @@
+/* Navbar styles */
+.navbar {
+  background-color: #800080; /* Purple color */
+  padding: 10px 20px; /* Reduced height for the navbar */
+  display: flex;
+  justify-content: space-between; /* Spread brand and nav items to both ends */
+  align-items: center;
+  width: 100%;
+}
+
+.navbar-brand {
+  font-size: 24px; /* Larger font size for the brand */
+  font-weight: 700;
+  color: white;
+  text-decoration: none; /* Remove underline from brand */
+}
+
+.navbar-list {
+  list-style-type: none;
+  display: flex;
+  gap: 20px; /* Space between items */
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-item {
+  font-size: 18px; /* Adjust font size */
+}
+
+.navbar-link {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px; /* Adjust padding for better space */
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.navbar-link:hover {
+  background-color: #993366; /* Lighter purple for hover */
+  border-radius: 5px;
+  transform: scale(1.05); /* Slight zoom on hover */
+}
+
+.navbar-link:focus {
+  outline: 2px solid #DA70D6; /* Light purple (orchid) focus effect */
+  outline-offset: 2px;
+}
+
+/* Adding margin-right for space from the right edge */
+.navbar-list {
+  margin-right: 30px; /* Add space from the right edge */
+}
+
+/* Dashboard container */
+.dashboard-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+/* Buttons */
+button {
+  background-color: #800080; /* Aura (purple) color */
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  margin: 5px; /* Space between buttons */
+}
+
+button:hover {
+  background-color: #993366; /* Purple hover effect */
+  transform: scale(1.05);
+}
+
+button:focus {
+  outline: 2px solid #DA70D6;
+  outline-offset: 2px;
+}
+
+/* Button container for dashboard */
+.button-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.dashboard-container div {
+  padding: 20px;
+}
+
+h1, p {
+  margin-bottom: 20px;
+}

@@ -1,0 +1,161 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4C64B7;
+  padding: 12px 20px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  font-family: playfair display;
+}
+
+/* Navbar Brand */
+.navbar-brand h1 {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Navigation Links */
+.navbar-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar-links li {
+  display: flex;
+  align-items: center;
+}
+
+/* Links and Profile Button */
+.navbar-links a,
+.profile-btn {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px 14px;
+  border-radius: 4px;
+  transition: 0.3s;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Add margin after Login/Register */
+.nav-item-spacing {
+  margin-right: 25px;
+}
+
+.navbar-links a:hover,
+.profile-btn:hover {
+  background-color: #d8b4fe;
+  color: #4C64B7;
+}
+
+/* Profile Dropdown */
+.profile-dropdown {
+  display: none;
+  position: absolute;
+  top: 55px;
+  right: 20px;
+  width: 270px;
+  background: white;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: left;
+  z-index: 1000;
+  flex-direction: column;
+}
+
+/* When dropdown is active, show it */
+.profile-dropdown.active {
+  display: flex;
+}
+
+/* Profile Info - Add More Margin */
+.profile-dropdown p {
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Logout Button - Top Right */
+.logout-btn {
+  background: #4C64B7;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  transition: 0.3s;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.logout-btn:hover {
+  background: #d8b4fe;
+  color: #4c64b7; /* Highlighted border on focus */
+}
+
+/* Donate Button inside Profile Dropdown */
+.donate-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #4C64B7;
+  color: white;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.donate-btn:hover {
+  background: #d8b4fe;
+  color: #4c64b7;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar-links {
+    flex-direction: column;
+    position: absolute;
+    top: 55px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.9);
+    width: 180px;
+    display: none;
+    padding: 12px;
+    border-radius: 5px;
+  }
+
+  .navbar-links.open {
+    display: flex;
+  }
+
+  .navbar-links a {
+    display: block;
+    text-align: center;
+    padding: 12px;
+  }
+}

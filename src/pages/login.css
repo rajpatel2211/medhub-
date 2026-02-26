@@ -1,0 +1,133 @@
+/* Full-Screen Background with Image */
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    background: url('/src/assets/bg11.jpg') center/cover no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Keeps the image fixed on scroll */
+    padding: 20px;
+}
+
+/* Transparent Card */
+.login-card {
+    background: rgba(255, 255, 255, 0.2); /* Transparent white */
+    backdrop-filter: blur(10px); /* Blurred effect */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #4C64B7;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Title */
+.login-title {
+    font-size: 28px;
+   
+    color: #4C64B7;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.login-subtitle {
+    font-size: 16px;
+    color: #4c64b7;
+    margin-bottom: 20px;
+}
+
+/* Form Inputs */
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #4c64b7; /* Added border */
+    border-radius: 8px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #333;
+    outline: none;
+    transition: 0.3s;
+}
+
+.login-card input:focus {
+    background: white;
+    border: 2px solid #000957; /* Highlighted border on focus */
+}
+.logi-card input:not(:placeholder-shown) {
+    background: #d1e7fd; /* Light blue background */
+}
+
+
+
+/* Centered & Small Button */
+.login-button {
+    display: block;
+    width: 60%;
+    margin: 15px auto;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #4C64B7;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    text-align: center;
+}
+
+.login-button:hover {
+    background: #d8b4fe;
+    color: #4c64b7;
+}
+
+/* Register Link */
+.register-link {
+    color: #fff;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.register-link a {
+    color: #000957;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .login-card {
+        width: 90%;
+        padding: 30px;
+    }
+
+    .login-title {
+        font-size: 24px;
+    }
+
+    .login-button {
+        width: 80%;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,159 @@
+/* Full-Screen Background with Image */
+.register-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    background: url('/src/assets/bg11.jpg') center/cover no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 20px;
+}
+
+/* Transparent Card */
+.register-card {
+    background: rgba(255, 255, 255, 0.2); /* Transparent white */    
+padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #4c64b7;
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Title */
+.register-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #4c64b7;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.register-subtitle {
+    font-size: 16px;
+    color:#4c64b7 ;
+    
+
+}
+/* Form Inputs */
+.register-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #4c64b7; /* Added border */
+    border-radius: 8px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #333;
+    outline: none;
+    transition: 0.3s;
+}
+
+.register-card input:focus {
+    background: white;
+    border: 2px solid #000957; /* Highlighted border on focus */
+}
+.register-card input:not(:placeholder-shown) {
+    background: #d1e7fd; /* Light blue background */
+}
+
+
+/* Gender Radio Buttons */
+.gender-container {
+    text-align: left;
+    color: #4c64b7;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.gender-options {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+      
+}
+.gender-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+   
+    font-size: 14px;
+}
+
+/* Centered & Small Button */
+.register-button {
+    display: block;
+    width: 60%;
+    margin: 15px auto;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #4c64b7;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    text-align: center;
+}
+
+.register-button:hover {
+    background: #d8b4fe;
+    color: #4c64b7;
+}
+
+/* Login Link */
+.login-link {
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.login-link a {
+    color: #000957;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .register-card {
+        width: 90%;
+        padding: 30px;
+    }
+
+    .register-title {
+        font-size: 24px;
+    }
+
+    .register-button {
+        width: 80%;
+        font-size: 14px;
+    }
+
+    .gender-options {
+        flex-direction: column;
+    }
+}

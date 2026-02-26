@@ -1,0 +1,74 @@
+.donate-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f8f9fa;
+  padding: 20px;
+  background: url('/src/assets/bg11.jpg') center/cover no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+h2 {
+  color: #4c64b7;
+  margin-bottom: 20px;
+  font-family: playfair display;
+}
+
+.donate-form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px #4c64b7;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-family: playfair display;
+}
+.checkbox-list{
+  align-items:left ;
+}
+
+label {
+  font-weight: bold;
+  color: #4c64b7;
+  font-family: playfair display;
+}
+
+select,
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #000957;
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: playfair display;
+}
+
+
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+button {
+  background-color: #4c64b7;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-family: playfair display;
+}
+
+button:hover {
+  background: #d8b4fe;
+  color: #4c64b7;
+}
